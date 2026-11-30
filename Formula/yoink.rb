@@ -1,25 +1,25 @@
 class Yoink < Formula
   desc "Commerce extension developer and operator CLI"
   homepage "https://github.com/jumpmindinc/commerce-yoink"
-  version "0.5.37"
+  version "0.5.38"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://yoink.cdn.jumpmind.cloud/yoink/0.5.37/yoink-aarch64-apple-darwin.tar.gz"
-      sha256 "0eae0bc89e81207cc495b6980cfc0fb8b2cc142e4b306a2560fb9cc8626c81e3"
+      url "https://yoink.cdn.jumpmind.cloud/yoink/0.5.38/yoink-aarch64-apple-darwin.tar.gz"
+      sha256 "6877ed9beea021febe00b3a52ff3abf9cf71c2fd01c7208f09ef91ac8cdca3a1"
     end
     if Hardware::CPU.intel?
-      url "https://yoink.cdn.jumpmind.cloud/yoink/0.5.37/yoink-x86_64-apple-darwin.tar.gz"
-      sha256 "7d96cb1025fc2c59a25d35bbc853ca2e8a2d74cdd1481d287fbcc302970ec1ca"
+      url "https://yoink.cdn.jumpmind.cloud/yoink/0.5.38/yoink-x86_64-apple-darwin.tar.gz"
+      sha256 "a3f2f203ca0e2f3e800e9f1dc8ea4fc226c78e39d8d7fc5819dd9e9f3f226533"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://yoink.cdn.jumpmind.cloud/yoink/0.5.37/yoink-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "74e47e85e863573a065694808b8c8dad6e64a618100d917f177d7740e6a4c69c"
+      url "https://yoink.cdn.jumpmind.cloud/yoink/0.5.38/yoink-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "1822b9fda69aa0cd8c0fce2f9aefcb1a1bc72b182fbc8e02fb8c171f178a25ae"
     end
     if Hardware::CPU.intel?
-      url "https://yoink.cdn.jumpmind.cloud/yoink/0.5.37/yoink-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "781d086f3dfaadff00cc88b8f3cf707c16befa15e410edcd830431ad7203788f"
+      url "https://yoink.cdn.jumpmind.cloud/yoink/0.5.38/yoink-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "67cef14636eefdafde9b3521a4feb9ae265fd2967be8067d4ad6b39b5207a276"
     end
   end
   license "LicenseRef-Proprietary"
