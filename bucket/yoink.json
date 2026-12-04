@@ -1,26 +1,26 @@
 {
     "$comment": [
-        "Scoop manifest template. The release workflow substitutes 0.5.39,",
-        "https://yoink.cdn.jumpmind.cloud/yoink/0.5.39/yoink-x86_64-pc-windows-msvc.zip and 4ecf288ea9b043a12b6be64e02d0d2f95b0a199305f947e3bdb810e8529b0388 and commits the result to the bucket repository.",
+        "Scoop manifest template. The release workflow substitutes 0.5.40,",
+        "https://yoink.cdn.jumpmind.cloud/yoink/0.5.40/yoink-x86_64-pc-windows-msvc.zip and e727362682ea07dab94b31d001c498dd11f5c94868c8b819eb9700daa66ee74b and commits the result to the bucket repository.",
         "",
-        "https://yoink.cdn.jumpmind.cloud/yoink/0.5.39/yoink-x86_64-pc-windows-msvc.zip is on the public downloads CDN, never a GitHub release: this",
+        "https://yoink.cdn.jumpmind.cloud/yoink/0.5.40/yoink-x86_64-pc-windows-msvc.zip is on the public downloads CDN, never a GitHub release: this",
         "repository is private, so a GitHub URL is a 404 for everyone who would",
         "install from a public bucket. There is no `checkver`/`autoupdate` for the",
         "same reason: the release workflow pushes the new manifest itself, and",
         "the GitHub API it would poll is not open to the public either.",
         "",
-        "4ecf288ea9b043a12b6be64e02d0d2f95b0a199305f947e3bdb810e8529b0388 is read from the .sha256 the release publishes beside the",
+        "e727362682ea07dab94b31d001c498dd11f5c94868c8b819eb9700daa66ee74b is read from the .sha256 the release publishes beside the",
         "archive, the same one the patched PowerShell installer verifies against,",
         "so there is exactly one published hash per archive."
     ],
-    "version": "0.5.39",
+    "version": "0.5.40",
     "description": "Command-line client for Jumpmind Commerce",
     "homepage": "https://github.com/jumpmindinc/commerce-yoink",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://yoink.cdn.jumpmind.cloud/yoink/0.5.39/yoink-x86_64-pc-windows-msvc.zip",
-            "hash": "4ecf288ea9b043a12b6be64e02d0d2f95b0a199305f947e3bdb810e8529b0388"
+            "url": "https://yoink.cdn.jumpmind.cloud/yoink/0.5.40/yoink-x86_64-pc-windows-msvc.zip",
+            "hash": "e727362682ea07dab94b31d001c498dd11f5c94868c8b819eb9700daa66ee74b"
         }
     },
     "bin": "yoink.exe",
